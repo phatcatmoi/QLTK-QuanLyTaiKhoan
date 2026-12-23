@@ -1,0 +1,8 @@
+
+<Solution>
+  <Project Path="QLTK.DAL/QLTK.DAL.csproj" />
+  <Project Path="QLTK.BLL/QLTK.BLL.csproj" />
+  <Project Path="QLTK.GUI/QLTK.GUI.csproj" />
+</Solution>
+
+
